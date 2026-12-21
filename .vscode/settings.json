@@ -1,12 +1,30 @@
 {
-  "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": false,
-  "[typescript]": {
-    "editor.defaultFormatter": "denoland.vscode-deno"
+  "deno.enable": false,
+  "task.autoDetect": "off", // hide default tasks
+  "editor.defaultFormatter": "dprint.dprint",
+  "editor.detectIndentation": false,
+
+  "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+  "js/ts.experimental.useTsgo": true,
+
+  "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": false,
+  "js/ts.referencesCodeLens.enabled": true,
+  "js/ts.preferences.autoImportSpecifierExcludeRegexes": [],
+
+  "explorer.fileNesting.patterns": {
+    "package.json": ".*, *.config.ts, *.config.js, tsconfig.json, dprint.*, pnpm-*",
+    "*.ts ": "${basename}-*.ts",
   },
-  "[jsonc]": {
-    "editor.defaultFormatter": "denoland.vscode-deno"
-  },
-  "[markdown]": {
-    "editor.defaultFormatter": "denoland.vscode-deno"
-  }
+
+  // "nodejs-testing.env": { "FORCE_COLOR": "0" },
+  "nodejs-testing.extensions": [{
+    "filePatterns": ["**/*{js,ts,tsx,jsx,mts,cts,cjs,mjs}"],
+    "parameters": [],
+    // "parameters": ["--env-file-if-exists=.env", "--import", "tsx"],
+    "extensions": ["ts"],
+  }],
+
+  "cSpell.words": [
+    "otpauth",
+  ],
 }

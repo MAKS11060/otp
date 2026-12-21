@@ -1,0 +1,79 @@
+{
+  "name": "@maks11060/otp",
+  "version": "2.0.0",
+  "description": "Collection of one-time password algorithms. hotp, totp, steamTotp, otpauth",
+  "keywords": [],
+  "homepage": "https://github.com/MAKS11060/otp",
+  "bugs": {
+    "url": "https://github.com/MAKS11060/otp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MAKS11060/otp.git"
+  },
+  "license": "MIT",
+  "author": "MASK11060",
+  "type": "module",
+  "exports": {
+    ".": "./src/mod.ts",
+    "./hotp": "./src/hotp.ts",
+    "./totp": "./src/totp.ts",
+    "./steam-totp": "./src/steam-totp.ts",
+    "./readable": "./src/readable.ts",
+    "./otpauth": "./src/otpauth.ts"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "fmt": "dprint fmt",
+    "tc": "tsc --noEmit",
+    "test": "node --test src/*.test.ts",
+    "build": "tsdown",
+    "pack:jsr": "pnpm dlx jsr pack --allow-dirty",
+    "prepack": "pnpm tc && pnpm test && pnpm build && pnpm transform-publish-config --extension mjs,d.mts --write"
+  },
+  "devDependencies": {
+    "@maks11060/transform-publish-config": "^0.0.1",
+    "@types/node": "^26.6.12",
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/mod.d.mts",
+        "default": "./dist/mod.mjs"
+      },
+      "./hotp": {
+        "types": "./dist/hotp.d.mts",
+        "default": "./dist/hotp.mjs"
+      },
+      "./totp": {
+        "types": "./dist/totp.d.mts",
+        "default": "./dist/totp.mjs"
+      },
+      "./steam-totp": {
+        "types": "./dist/steam-totp.d.mts",
+        "default": "./dist/steam-totp.mjs"
+      },
+      "./readable": {
+        "types": "./dist/readable.d.mts",
+        "default": "./dist/readable.mjs"
+      },
+      "./otpauth": {
+        "types": "./dist/otpauth.d.mts",
+        "default": "./dist/otpauth.mjs"
+      }
+    }
+  }
+}

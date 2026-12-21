@@ -1,0 +1,24 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@maks11060/otp",
+  "version": "0.0.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/mod.ts",
+    "./hotp": "./src/hotp.ts",
+    "./totp": "./src/totp.ts",
+    "./steam-totp": "./src/steam-totp.ts",
+    "./readable": "./src/readable.ts",
+    "./otpauth": "./src/otpauth.ts"
+  },
+  "publish": {
+    "exclude": [
+      ".github",
+      ".vscode",
+      "*.json",
+      "*.ts",
+      "*.yaml",
+      "**/*.test.ts"
+    ]
+  }
+}
