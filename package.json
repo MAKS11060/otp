@@ -1,8 +1,8 @@
 {
   "name": "@maks11060/otp",
-  "version": "2.0.0",
-  "description": "Collection of one-time password algorithms. hotp, totp, steamTotp, otpauth",
-  "keywords": [],
+  "version": "0.0.0",
+  "description": "Collection of one-time password algorithms. hotp, totp, steam-totp, otpauth",
+  "keywords": ["hotp", "totp", "steam-totp", "otpauth"],
   "homepage": "https://github.com/MAKS11060/otp",
   "bugs": {
     "url": "https://github.com/MAKS11060/otp/issues"
