@@ -44,7 +44,7 @@ jobs:
         run: pnpm build
 
       - name: Publish to npm (OIDC)
-        run: pnpm publish --provenance --access public --no-git-checks --dry-run
+        run: pnpm publish --provenance --access public --no-git-checks
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3.1.0
@@ -80,4 +80,4 @@ jobs:
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
           echo "Setting version to $VERSION"
-          pnpm dlx jsr publish --set-version $VERSION --dry-run
+          pnpm dlx jsr publish --set-version $VERSION
