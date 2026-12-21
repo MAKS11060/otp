@@ -1,0 +1,30 @@
+{
+  "newLineKind": "auto",
+  "typescript": {
+    "arrowFunction.useParentheses": "force",
+    "exportDeclaration.spaceSurroundingNamedExports": false,
+    "importDeclaration.spaceSurroundingNamedImports": false,
+    "lineWidth": 120,
+    "quoteStyle": "alwaysSingle",
+    "spaceAround": false,
+    "spaceSurroundingProperties": false,
+    "semicolons": "asi",
+  },
+  "json": {
+    "trailingCommas": "jsonc",
+    "jsonTrailingCommaFiles": ["dprint.json", "{j,t}sconfig*.json", ".vscode/*.json"],
+  },
+  "markdown": {},
+  "yaml": {},
+  "excludes": [
+    "**/node_modules",
+    "**/*-lock.json",
+    "**/*-lock.yaml",
+  ],
+  "plugins": [
+    "npm:@dprint/typescript@0.104.2",
+    "npm:@dprint/json@0.28.3",
+    "npm:@dprint/markdown@0.31.1",
+    "npm:dprint-plugin-yaml@0.6.0",
+  ],
+}
